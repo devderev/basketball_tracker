@@ -1,0 +1,12 @@
+{
+  "0":  {"name": "Tyler Brooks",   "position": "PG", "team": "Home"},
+  "2":  {"name": "Andre Davis",    "position": "SG", "team": "Home"},
+  "4":  {"name": "Marcus Lee",     "position": "SF", "team": "Home"},
+  "7":  {"name": "Devon Price",    "position": "C",  "team": "Home"},
+  "12": {"name": "Jayden Smith",   "position": "PF", "team": "Home"},
+  "21": {"name": "Chris Wallace",  "position": "PG", "team": "Away"},
+  "23": {"name": "James Morgan",   "position": "SF", "team": "Away"},
+  "31": {"name": "Kevin Hart",     "position": "PF", "team": "Away"},
+  "34": {"name": "Malik Johnson",  "position": "C",  "team": "Away"},
+  "42": {"name": "Darius Cole",    "position": "SG", "team": "Away"}
+}

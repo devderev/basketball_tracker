@@ -1,0 +1,18 @@
+# Basketball Player Tracking — dependencies
+# Install: pip install -r requirements.txt
+
+# Core vision
+opencv-python>=4.9.0
+ultralytics>=8.2.0        # YOLOv8 — downloads yolov8m.pt on first run
+supervision>=0.21.0       # ByteTrack wrapper + Detections API
+numpy>=1.26.0
+
+# OCR
+paddlepaddle>=2.6.0       # CPU build; use paddlepaddle-gpu for CUDA
+paddleocr>=2.7.3
+
+# Video export
+# ffmpeg-python>=0.2.0    # optional: for ffmpeg post-processing
+
+# Dev / debug
+# matplotlib>=3.8.0       # optional: for polygon visualisation notebooks
